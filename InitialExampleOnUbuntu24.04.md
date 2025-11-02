@@ -38,7 +38,7 @@ voila
 deactivate
 ```
 
-## symptoms which may relate to the need to following the above
+## symptoms which may relate to the need to follow the above
 
 The command 'python3 ixbrl_reporter' yields the message
 ImportError: attempted relative import with no known parent package
