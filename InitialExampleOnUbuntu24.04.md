@@ -38,6 +38,10 @@ voila
 deactivate
 ```
 
+## Weaknesses
+This procedure creates a venv with ixbrl-reporter in it.\
+Thinking ahead ... ixbrl-reporter-jsonnet should be used in conjunction this this, so the venv should probably contain both these projects (as sub directories)
+
 ## symptoms which may relate to the need to follow the above
 
 The command 'python3 ixbrl_reporter' yields the message
