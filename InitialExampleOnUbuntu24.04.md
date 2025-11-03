@@ -1,4 +1,4 @@
-# Getting an Initial Example to run on Ubuntu 24.04 (Oct 2025)
+# Getting an Initial Example to run on Ubuntu 24.04
 _This procedure results in a file called accts.html which can be viewed in firefox/chrome and has ixbrl tags in it._
 
 ## The Procedure
@@ -53,3 +53,8 @@ ixbrl_reporter: command not found
 
 The command 'pip install .'
 error: externally-managed-environment ... try apt install python3-xyz ... See /usr/share/doc/python3.12/README.venv for more information
+
+## Versions
+* Ubuntu 24.04 (Oct 2025)
+* Python 3.12.3
+* ixbrl-reporter v1.2.0
