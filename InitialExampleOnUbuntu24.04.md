@@ -1,4 +1,4 @@
-# Getting an Initial Example to run on Ubuntu 24.04
+# Getting an Initial Example to run on Ubuntu 24.04 (Oct 2025)
 _This procedure results in a file called accts.html which can be viewed in firefox/chrome and has ixbrl tags in it._
 
 ## The Procedure
