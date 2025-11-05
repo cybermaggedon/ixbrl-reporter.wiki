@@ -9,10 +9,12 @@ This procedure expects you to run the ixbrl-reporter python code in a Virtual En
 sudo apt install python3-venv
 ```
 _This is going to create a sub-directory below the current directory and populate that new sub-directory._
-* Download a copy of ixbrl-reporter
+* Download ixbrl-reporter and get a version of it\
+_please ignore warnings about a detached HEAD_
 ```
 git clone https://github.com/cybermaggedon/ixbrl-reporter.git
 cd ixbrl-reporter
+git checkout v1.2.0
 ```
 * Setup a venv
 ```
